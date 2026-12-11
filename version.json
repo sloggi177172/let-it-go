@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.36",
+  "latestVersion": "1.0.37",
   "minRequiredVersion": "1.0.31",
   "forceUpdate": false,
-  "message": "发现新版本 1.0.36，员工可使用原软件账号和密码直接登录。"
+  "message": "发现新版本 1.0.37，修复 Windows 启动黑屏、重复启动和本地服务残留问题。"
 }

@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.33",
+  "latestVersion": "1.0.34",
   "minRequiredVersion": "1.0.31",
   "forceUpdate": false,
-  "message": "发现新版本 1.0.33，包含 GPT-2.6 生图和 GIF 动图支持。"
+  "message": "发现新版本 1.0.34，支持双 Nano banana 模型、多图任务文件夹和分层 PSD 导出。"
 }

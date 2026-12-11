@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.35",
+  "latestVersion": "1.0.36",
   "minRequiredVersion": "1.0.31",
   "forceUpdate": false,
-  "message": "发现新版本 1.0.35，支持使用公司账号直接生图、描述图片和分析广告。首次登录请领取个人激活密码。"
+  "message": "发现新版本 1.0.36，员工可使用原软件账号和密码直接登录。"
 }

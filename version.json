@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.37",
+  "latestVersion": "1.0.38",
   "minRequiredVersion": "1.0.31",
   "forceUpdate": false,
-  "message": "发现新版本 1.0.37，修复 Windows 启动黑屏、重复启动和本地服务残留问题。"
+  "message": "发现新版本 1.0.38，修复部分电脑升级后本地服务已启动却一直提示超时的问题。"
 }
